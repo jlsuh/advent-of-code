@@ -1,0 +1,16 @@
+name: aoc2026
+services:
+  aoc-sql-server:
+    container_name: aoc-sql-server
+    environment:
+      SA_PASSWORD: Password1!
+      ACCEPT_EULA: "Y"
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:1434:1433"
+    volumes:
+      - .:/aoc2026
+      - data:/var/opt/mssql
+volumes:
+  data:
