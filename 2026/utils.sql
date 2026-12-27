@@ -44,7 +44,7 @@ go
 
 create function aoc2026.occurrences(
     @str varchar(max),
-    @c char
+    @c char(1)
 )
 returns int
 as
