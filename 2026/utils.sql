@@ -41,3 +41,14 @@ begin
     return (select cast(round(exp(sum(log(n))), 0) as bigint) from @ns)
 end
 go
+
+create function aoc2026.occurrences(
+    @str varchar(max),
+    @c char
+)
+returns int
+as
+begin
+    return len(@str) - len(replace(@str, @c, ''))
+end
+go
