@@ -5,6 +5,7 @@ services:
     environment:
       SA_PASSWORD: Password1!
       ACCEPT_EULA: "Y"
+      SQLCMDMAXVARTYPEWIDTH: "8000"
     image: mcr.microsoft.com/mssql/server:2019-latest
     platform: linux/amd64
     ports:
